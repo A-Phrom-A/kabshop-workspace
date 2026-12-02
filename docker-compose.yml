@@ -1,0 +1,22 @@
+services:
+  backend:
+    build: ../kabshop-backend
+    ports:
+      - "7860:7860"
+    env_file:
+      - .env
+    volumes:
+      - ../kabshop-backend:/app
+
+  frontend:
+    image: node:20-alpine
+    working_dir: /app
+    command: sh -c "npm install && npm run dev"
+    ports:
+      - "3000:3000"
+    environment:
+      - NEXT_PUBLIC_API_URL=http://localhost:7860
+    volumes:
+      - ../kabshop-frontend:/app
+    depends_on:
+      - backend
