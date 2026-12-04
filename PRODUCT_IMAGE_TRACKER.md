@@ -26,10 +26,10 @@
 | [x] | Done | `2f4da364-bd74-47d0-baa6-bcb0540e8cca` | ปากกาลูกลื่น Brass Executive | Matte Charcoal Black & Copper Accent (flat-lay) | `/products/generated/pens/2f4da364.jpg` |
 | [x] | Done | `42c6dfa2-77b2-41ba-be92-a51bfaaccc82` | ปากกาหมึกซึม Minimalist Matte Black | Warm Ivory Cream & Forest Green (minimalist pedestal) | `/products/generated/pens/42c6dfa2.jpg` |
 | [x] | Done | `73f78c5d-c1c5-4d4a-add9-290b200f3314` | ปากกาไฮไลท์ Pastel Set (6 สี) | Deep Burgundy Wine & Antique Brass (open/gift presentation) | `/products/generated/pens/73f78c5d.jpg` |
-| [ ] | Batch 2 | `1518042d-341f-4f95-8ce3-f47ec81cf9c0` | ปากกาตัดเส้น Fineliner 0.3mm | Slate Grey & Champagne Gold (macro detail shot) | `/products/generated/pens/1518042d.jpg` |
-| [ ] | Batch 2 | `8ffd6272-ee36-4346-9bfc-936b0f6d8222` | ปากกาพู่กัน Calligraphy Brush | Teal Jade & White Marble (soft daylight studio) | `/products/generated/pens/8ffd6272.jpg` |
-| [ ] | Batch 2 | `aec4e3fe-d737-4203-a604-fa072b43908e` | ปากกาลบได้ Erasable Gel 0.5mm | Espresso Brown Leather & Gold Foil (overhead desk setup) | `/products/generated/pens/aec4e3fe.jpg` |
-| [ ] | Batch 2 | `ddb91d57-830a-4302-855c-b517c8675708` | ปากกาลูกลื่น Multi-Pen 4-in-1 | Sage Green & Natural Wood (eco-minimalist backdrop) | `/products/generated/pens/ddb91d57.jpg` |
+| [x] | Done | `1518042d-341f-4f95-8ce3-f47ec81cf9c0` | ปากกาตัดเส้น Fineliner 0.3mm | Slate Grey & Champagne Gold (macro detail shot) | `/products/generated/pens/1518042d.jpg` |
+| [x] | Done | `8ffd6272-ee36-4346-9bfc-936b0f6d8222` | ปากกาพู่กัน Calligraphy Brush | Teal Jade & White Marble (soft daylight studio) | `/products/generated/pens/8ffd6272.jpg` |
+| [x] | Done | `aec4e3fe-d737-4203-a604-fa072b43908e` | ปากกาลบได้ Erasable Gel 0.5mm | Espresso Brown Leather & Gold Foil (overhead desk setup) | `/products/generated/pens/aec4e3fe.jpg` |
+| [x] | Done | `ddb91d57-830a-4302-855c-b517c8675708` | ปากกาลูกลื่น Multi-Pen 4-in-1 | Sage Green & Natural Wood (eco-minimalist backdrop) | `/products/generated/pens/ddb91d57.jpg` |
 | [ ] | Batch 3 | `78cc67bb-ace9-4de1-96bc-42d2d6e59778` | ปากกาเซ็นชื่อ Rollerball Gold Trim | Obsidian & Rose Gold Limited Edition (luxury velvet tray) | `/products/generated/pens/78cc67bb.jpg` |
 
 ## Notebooks (`notebooks`) — 10 ชิ้น
