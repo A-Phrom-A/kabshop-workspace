@@ -30,14 +30,14 @@
 | [x] | Done | `8ffd6272-ee36-4346-9bfc-936b0f6d8222` | ปากกาพู่กัน Calligraphy Brush | Teal Jade & White Marble (soft daylight studio) | `/products/generated/pens/8ffd6272.jpg` |
 | [x] | Done | `aec4e3fe-d737-4203-a604-fa072b43908e` | ปากกาลบได้ Erasable Gel 0.5mm | Espresso Brown Leather & Gold Foil (overhead desk setup) | `/products/generated/pens/aec4e3fe.jpg` |
 | [x] | Done | `ddb91d57-830a-4302-855c-b517c8675708` | ปากกาลูกลื่น Multi-Pen 4-in-1 | Sage Green & Natural Wood (eco-minimalist backdrop) | `/products/generated/pens/ddb91d57.jpg` |
-| [ ] | Batch 3 | `78cc67bb-ace9-4de1-96bc-42d2d6e59778` | ปากกาเซ็นชื่อ Rollerball Gold Trim | Obsidian & Rose Gold Limited Edition (luxury velvet tray) | `/products/generated/pens/78cc67bb.jpg` |
+| [x] | Done | `78cc67bb-ace9-4de1-96bc-42d2d6e59778` | ปากกาเซ็นชื่อ Rollerball Gold Trim | Obsidian & Rose Gold Limited Edition (luxury velvet tray) | `/products/generated/pens/78cc67bb.jpg` |
 
 ## Notebooks (`notebooks`) — 10 ชิ้น
 
 | สถานะ | Batch | Product ID | ชื่อสินค้า | Unique Design Spec (สี / วัสดุ / มุมกล้อง) | ไฟล์ปลายทาง |
 | :---: | :---: | :--- | :--- | :--- | :--- |
 | [x] | Done | `08fb03b9-119f-4b02-9f03-469cc7fc7a6c` | สมุดโน้ตปกแข็ง A5 Emerald Edition | Dark Emerald & 18K Gold Trim (studio upright) | `/products/generated/notebooks/08fb03b9.jpg` |
-| [ ] | Batch 3 | `14113479-5ebc-40f1-a05e-059ce9173f1d` | สมุดโน้ต Pocket B6 พกพา | Midnight Blue & Brushed Silver (angled 3/4 view) | `/products/generated/notebooks/14113479.jpg` |
+| [x] | Done | `14113479-5ebc-40f1-a05e-059ce9173f1d` | สมุดโน้ต Pocket B6 พกพา | Midnight Blue & Brushed Silver (angled 3/4 view) | `/products/generated/notebooks/14113479.jpg` |
 | [ ] | Batch 3 | `4106f876-608b-4f15-8590-19f80c7a4af1` | สมุดกริด Dot Grid A4 สำหรับออกแบบ | Matte Charcoal Black & Copper Accent (flat-lay) | `/products/generated/notebooks/4106f876.jpg` |
 | [ ] | Batch 3 | `9a52f813-5523-469a-bbd4-8c9e24abdd0c` | สมุดแพลนเนอร์รายสัปดาห์ Undated | Warm Ivory Cream & Forest Green (minimalist pedestal) | `/products/generated/notebooks/9a52f813.jpg` |
 | [ ] | Batch 4 | `5f7951e1-6f39-4715-b2ad-3375a5f6776e` | สมุดสเก็ตช์ภาพ 160 แกรม | Deep Burgundy Wine & Antique Brass (open/gift presentation) | `/products/generated/notebooks/5f7951e1.jpg` |
