@@ -6,14 +6,14 @@
 - **Batch Size**: สร้างครั้งละ **3–4 รูป** เพื่อป้องกัน `429 RESOURCE_EXHAUSTED`
 - **ความยูนีค**: สินค้าทุกชิ้นในหมวดเดียวกันต้องใช้ **สี วัสดุ และการจัดวางต่างกัน** ตามคอลัมน์ Unique Design Spec ด้านล่าง
 - **โฟลเดอร์ปลายทาง**: `kabshop-frontend/public/products/generated/<category-slug>/<product-id-prefix>.jpg`
-- **รูปที่เจนไว้แล้ว (11 รูป)**:
-  - `pens`: `pen-1.jpg` ถึง `pen-5.jpg` (5 มุมของ ปากกาหมึกซึม Emerald Gold 18K)
-  - `pencils`: `pencil.jpg` (1 รูป)
-  - `notebooks`: `notebook.jpg` (1 รูป)
-  - `pocket-notebooks`: `pocket.jpg` (1 รูป)
-  - `erasers`: `eraser.jpg` (1 รูป)
-  - `various-tools`: `tools.jpg` (1 รูป)
-  - `science-books`: `book.jpg` (1 รูป)
+- **ความคืบหน้าล่าสุด**:
+  - `pens`: **10/10 ชิ้น (ครบแล้ว ✅)** — `pen-1..5.jpg` + Batch 1, 2, 3 (`7b2f6ede`, `2f4da364`, `42c6dfa2`, `73f78c5d`, `1518042d`, `8ffd6272`, `aec4e3fe`, `ddb91d57`, `78cc67bb`)
+  - `notebooks`: **2/10 ชิ้น** — `notebook.jpg` (`08fb03b9`) + `14113479.jpg` (เหลือ Batch 3 อีก 2 ชิ้นคือ `4106f876`, `9a52f813`)
+  - `pencils`: `pencil.jpg` (1/10)
+  - `pocket-notebooks`: `pocket.jpg` (1/10)
+  - `erasers`: `eraser.jpg` (1/10)
+  - `various-tools`: `tools.jpg` (1/10)
+  - `science-books`: `book.jpg` (1/10)
 
 ---
 
