@@ -22,10 +22,10 @@
 | สถานะ | Batch | Product ID | ชื่อสินค้า | Unique Design Spec (สี / วัสดุ / มุมกล้อง) | ไฟล์ปลายทาง |
 | :---: | :---: | :--- | :--- | :--- | :--- |
 | [x] | Done | `52c9a4d5-b09f-461d-ba75-7e61008d4288` | ปากกาหมึกซึม Emerald Gold 18K | Dark Emerald & 18K Gold Trim (studio upright) | `/products/generated/pens/52c9a4d5.jpg` |
-| [ ] | Batch 1 | `7b2f6ede-9d07-463e-9b17-0c37d815b1c4` | ปากกาเจลพรีเมียม KabShop 0.5mm | Midnight Blue & Brushed Silver (angled 3/4 view) | `/products/generated/pens/7b2f6ede.jpg` |
-| [ ] | Batch 1 | `2f4da364-bd74-47d0-baa6-bcb0540e8cca` | ปากกาลูกลื่น Brass Executive | Matte Charcoal Black & Copper Accent (flat-lay) | `/products/generated/pens/2f4da364.jpg` |
-| [ ] | Batch 1 | `42c6dfa2-77b2-41ba-be92-a51bfaaccc82` | ปากกาหมึกซึม Minimalist Matte Black | Warm Ivory Cream & Forest Green (minimalist pedestal) | `/products/generated/pens/42c6dfa2.jpg` |
-| [ ] | Batch 1 | `73f78c5d-c1c5-4d4a-add9-290b200f3314` | ปากกาไฮไลท์ Pastel Set (6 สี) | Deep Burgundy Wine & Antique Brass (open/gift presentation) | `/products/generated/pens/73f78c5d.jpg` |
+| [x] | Done | `7b2f6ede-9d07-463e-9b17-0c37d815b1c4` | ปากกาเจลพรีเมียม KabShop 0.5mm | Midnight Blue & Brushed Silver (angled 3/4 view) | `/products/generated/pens/7b2f6ede.jpg` |
+| [x] | Done | `2f4da364-bd74-47d0-baa6-bcb0540e8cca` | ปากกาลูกลื่น Brass Executive | Matte Charcoal Black & Copper Accent (flat-lay) | `/products/generated/pens/2f4da364.jpg` |
+| [x] | Done | `42c6dfa2-77b2-41ba-be92-a51bfaaccc82` | ปากกาหมึกซึม Minimalist Matte Black | Warm Ivory Cream & Forest Green (minimalist pedestal) | `/products/generated/pens/42c6dfa2.jpg` |
+| [x] | Done | `73f78c5d-c1c5-4d4a-add9-290b200f3314` | ปากกาไฮไลท์ Pastel Set (6 สี) | Deep Burgundy Wine & Antique Brass (open/gift presentation) | `/products/generated/pens/73f78c5d.jpg` |
 | [ ] | Batch 2 | `1518042d-341f-4f95-8ce3-f47ec81cf9c0` | ปากกาตัดเส้น Fineliner 0.3mm | Slate Grey & Champagne Gold (macro detail shot) | `/products/generated/pens/1518042d.jpg` |
 | [ ] | Batch 2 | `8ffd6272-ee36-4346-9bfc-936b0f6d8222` | ปากกาพู่กัน Calligraphy Brush | Teal Jade & White Marble (soft daylight studio) | `/products/generated/pens/8ffd6272.jpg` |
 | [ ] | Batch 2 | `aec4e3fe-d737-4203-a604-fa072b43908e` | ปากกาลบได้ Erasable Gel 0.5mm | Espresso Brown Leather & Gold Foil (overhead desk setup) | `/products/generated/pens/aec4e3fe.jpg` |
